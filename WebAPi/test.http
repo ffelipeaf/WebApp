@@ -1,0 +1,21 @@
+### GET request to example server
+GET http://localhost:5176/todos
+### 
+
+
+POST http://localhost:5176/todos
+Content-Type: application/json
+
+{
+    "id": 1,
+    "name": "write a test",
+    "dueDate": "2026-01-01",
+    "isCompleted": false
+}
+### GET request to example server
+GET http://localhost:5176/todos/1
+
+
+####
+GET http://localhost:5176/tasks/1
+
